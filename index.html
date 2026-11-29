@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shree Padmavathi</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap">
+    <title>Shree Padmavathi | Data Analyst, Data Engineer & Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,19 +15,20 @@
 
 <header>
     <nav class="navbar">
-        <div class="nav-brand">Shree<span class="brand-dot">.</span></div>
+        <a href="#home" class="nav-brand">Shree<span class="brand-dot">.</span></a>
         <ul class="nav-menu">
             <li><a href="#home" class="nav-link active">Home</a></li>
             <li><a href="#about" class="nav-link">About</a></li>
             <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#internships" class="nav-link">Internships</a></li>
+            <li><a href="#internships" class="nav-link">Experience</a></li>
             <li><a href="#project" class="nav-link">Projects</a></li>
+            <li><a href="#certifications" class="nav-link">Certifications</a></li>
             <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
         <div class="nav-cta">
             <a href="#contact" class="cta-btn">Let's Talk</a>
         </div>
-        <div class="hamburger">
+        <div class="hamburger" aria-label="Toggle Menu" tabindex="0">
             <span></span><span></span><span></span>
         </div>
     </nav>
@@ -34,108 +37,104 @@
 <main>
 
 <!-- ========================= HOME ========================= -->
-
 <section id="home" class="section home">
     <div class="container">
         <div class="home-content">
             <div class="home-text">
-
-                <div class="greeting">👋 Hello there!</div>
+                <div class="availability-badge">
+                    <span class="status-dot"></span> Open to Data, Analytics & Software Roles
+                </div>
 
                 <h1 class="hero-title">I'm <span class="accent">Shree Padmavathi</span></h1>
 
                 <h2 class="hero-subtitle" id="rotating-profession">
-                    AI Engineer • Full-Stack Developer • DevOps Engineer
+                    Data & Product Analyst • Data Engineer • Software Developer
                 </h2>
 
                 <p class="hero-desc">
-                    I'm Shree — an AI Engineer, Full-Stack Developer and DevOps Automation enthusiast.  
-                    I love building intelligent, scalable and beautifully designed digital systems using 
-                    modern AI/ML workflows, backend engineering, automation pipelines and strong UI/UX fundamentals.
+                    Computer Science graduate (BE CSE, 8.8 CGPA) & IIT Madras BS Data Science student with hands-on experience in 
+                    <strong>SQL, Python, ETL pipelines, and data-driven applications</strong>. Curious about why users behave the way 
+                    they do and motivated to turn structured data into practical product decisions.
                 </p>
 
                 <div class="hero-stats">
                     <div class="stat">
-                        <span class="stat-number">6+</span>
-                        <span class="stat-label">Major Projects</span>
+                        <span class="stat-number">8.8</span>
+                        <span class="stat-label">BE CSE CGPA</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">Final Year</span>
-                        <span class="stat-label">CSE Student</span>
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Tech Internships</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number">∞</span>
-                        <span class="stat-label">Continuous Learning</span>
+                        <span class="stat-number">IITM</span>
+                        <span class="stat-label">BS Data Science</span>
                     </div>
                 </div>
 
                 <div class="hero-actions">
-                    <button class="hire-btn primary">
-                        <span>Hire Me</span><i class="fas fa-arrow-right"></i>
-                    </button>
-                    <button class="hire-btn secondary">
-                        <i class="fas fa-download"></i><span>Download CV</span>
-                    </button>
+                    <a href="#contact" class="hire-btn primary">
+                        <span>Get In Touch</span><i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="Padmavathi_Resume_Updated.pdf" download="Shree_Padmavathi_Resume.pdf" class="hire-btn secondary">
+                        <i class="fas fa-download"></i><span>Download Resume</span>
+                    </a>
                 </div>
 
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/shree-padmavathi-s-229486262/" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/sshreepadmavathi" class="social-icon github"><i class="fab fa-github"></i></a>
-                    <a href="https://www.instagram.com/_shxee._.x04/" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com/in/shree-padmavathi-s-229486262" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon linkedin"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/sshreepadmavathi" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon github"><i class="fab fa-github"></i></a>
+                    <a href="mailto:sshreepadmavathi@gmail.com" aria-label="Email" class="social-icon email"><i class="fas fa-envelope"></i></a>
                 </div>
             </div>
 
             <div class="home-image">
                 <div class="image-container">
-                    <img src="images/anime.jpg" alt="Anime Shree" class="profile-image">
+                    <div class="image-glow"></div>
+                    <img src="images/profile.png" alt="Shree Padmavathi" class="profile-image">
 
                     <div class="floating-card card-1">
-                        <i class="fas fa-code"></i><span>Clean Code</span>
+                        <i class="fas fa-database"></i><span>SQL & Python</span>
                     </div>
                     <div class="floating-card card-2">
-                        <i class="fas fa-brain"></i><span>AI/ML</span>
+                        <i class="fas fa-project-diagram"></i><span>Airflow ETL</span>
                     </div>
                     <div class="floating-card card-3">
-                        <i class="fas fa-server"></i><span>Full-Stack</span>
+                        <i class="fas fa-chart-line"></i><span>Data Insights</span>
                     </div>
                 </div>
             </div>
-
         </div>
     </div>
 </section>
 
-
 <!-- ========================= ABOUT ========================= -->
-
 <section id="about" class="section about">
     <div class="container">
         <div class="about-content">
-
             <div class="about-image">
                 <div class="image-wrapper">
-                    <img src="images/real.jpg" alt="Shree real image" class="about-img">
+                    <img src="images/profile.png" alt="Shree Padmavathi" class="about-img">
                     <div class="experience-badge">
-                        <span class="badge-number">4th Yr</span>
-                        <span class="badge-text">CSE</span>
+                        <span class="badge-number">2026</span>
+                        <span class="badge-text">CSE Grad</span>
                     </div>
                 </div>
             </div>
 
             <div class="about-text">
-                <h2 class="section-title">About Me</h2>
+                <h2 class="section-title left-align">About Me</h2>
 
                 <div class="about-description">
                     <p>
-                        I am an AI Engineer, Full-Stack Developer and DevOps enthusiast focused on building 
-                        end-to-end intelligent systems. I enjoy creating solutions that combine strong engineering 
-                        fundamentals, efficient automation and elegant UI/UX design.
+                        I am a Computer Science graduate with hands-on experience in <strong>SQL, Python, data analysis, and full-stack data-driven applications</strong>. 
+                        Through internships at <strong>Deloitte, Everlytics, and CIIRC JIT</strong>, I have worked closely with user and application data, 
+                        built reliable data pipelines, and translated structured datasets into actionable insights.
                     </p>
 
                     <p>
-                        My interests include AI/ML (HuggingFace, LangChain, RAG), backend development, cloud automation, 
-                        Docker, Linux, and emerging tech such as blockchain & smart contracts.  
-                        I believe in continuous learning and clean technical execution.
+                        I am deeply curious about user behavior and passionate about bridging data engineering, analytics, and clean software architecture 
+                        to drive practical product decisions.
                     </p>
                 </div>
 
@@ -143,152 +142,116 @@
                     <div class="highlight">
                         <i class="fas fa-graduation-cap"></i>
                         <div>
-                            <h4>Education</h4>
-                            <p>B.E CSE — Jyothy Institute of Technology</p>
-                            <p>BS Degree (Foundation) — IIT Madras</p>
+                            <h4>Jyothy Institute of Technology, Bangalore (2022–2026)</h4>
+                            <p>Bachelor of Engineering (BE) in Computer Science — <strong>CGPA: 8.8</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="highlight">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <h4>Indian Institute of Technology (IIT) Madras (2023–Present)</h4>
+                            <p>BS in Data Science — <strong>Foundation Completed</strong></p>
                         </div>
                     </div>
 
                     <div class="highlight">
                         <i class="fas fa-map-marker-alt"></i>
                         <div>
-                            <h4>Location</h4>
-                            <p>Bangalore, India</p>
-                        </div>
-                    </div>
-
-                    <div class="highlight">
-                        <i class="fas fa-briefcase"></i>
-                        <div>
-                            <h4>Experience</h4>
-                            <p>AI, Full-Stack Development, DevOps Automation</p>
+                            <h4>Location & Contact</h4>
+                            <p>Bangalore, India • sshreepadmavathi@gmail.com</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="about-actions">
-                    <button class="about-btn"><span>Download CV</span><i class="fas fa-download"></i></button>
+                    <a href="Padmavathi_Resume_Updated.pdf" download="Shree_Padmavathi_Resume.pdf" class="about-btn">
+                        <span>Download Resume</span><i class="fas fa-download"></i>
+                    </a>
                 </div>
-
             </div>
         </div>
     </div>
 </section>
 
 <!-- ========================= SKILLS ========================= -->
-
 <section id="skills" class="section skills">
     <div class="container">
-        <h2 class="section-title">Skills & Expertise</h2>
+        <h2 class="section-title">Technical Skills</h2>
         <div class="skills-content">
             <div class="skills-grid">
 
-                <!-- AI & Machine Learning -->
                 <div class="skill-category">
-                    <h3>AI & Machine Learning</h3>
-                    <div class="skill-items">
-                        <div class="skill-item"><i class="fab fa-python"></i><span>Python (ML)</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-brain"></i><span>TensorFlow</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-cogs"></i><span>Scikit-Learn</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-robot"></i><span>HuggingFace NLP</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-brain"></i><span>RAG / LangChain</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
-                        </div>
+                    <div class="skill-cat-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
+                        <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+                        <span class="skill-tag"><i class="fab fa-js"></i> TypeScript</span>
+                        <span class="skill-tag"><i class="fab fa-php"></i> PHP</span>
                     </div>
                 </div>
 
-                <!-- Programming Languages -->
                 <div class="skill-category">
-                    <h3>Programming Languages</h3>
-                    <div class="skill-items">
-                        <div class="skill-item"><i class="fab fa-java"></i><span>Java</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fab fa-python"></i><span>Python</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fab fa-js-square"></i><span>JavaScript</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
-                        </div>
+                    <div class="skill-cat-header">
+                        <i class="fas fa-chart-pie"></i>
+                        <h3>Data Analysis</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Exploratory Data Analysis (EDA)</span>
+                        <span class="skill-tag">Data Cleaning</span>
+                        <span class="skill-tag">Data Validation</span>
                     </div>
                 </div>
 
-                <!-- Full-Stack Development -->
                 <div class="skill-category">
-                    <h3>Full-Stack Development</h3>
-                    <div class="skill-items">
-                        <div class="skill-item"><i class="fab fa-react"></i><span>React.js</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-server"></i><span>Node.js & Express</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fab fa-html5"></i><span>HTML & CSS</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
-                        </div>
+                    <div class="skill-cat-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>Machine Learning & AI</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Random Forest</span>
+                        <span class="skill-tag">Model Evaluation</span>
+                        <span class="skill-tag">MLflow</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">Tesseract OCR</span>
                     </div>
                 </div>
 
-                <!-- Databases -->
                 <div class="skill-category">
-                    <h3>Databases</h3>
-                    <div class="skill-items">
-                        <div class="skill-item"><i class="fas fa-database"></i><span>MongoDB</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-database"></i><span>MySQL</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
-                        </div>
+                    <div class="skill-cat-header">
+                        <i class="fas fa-stream"></i>
+                        <h3>Data Engineering & Databases</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Apache Airflow</span>
+                        <span class="skill-tag">ETL</span>
+                        <span class="skill-tag">Data Pipelines</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">MongoDB</span>
                     </div>
                 </div>
 
-                <!-- DevOps -->
-                <div class="skill-category">
-                    <h3>DevOps & Tools</h3>
-                    <div class="skill-items">
-                        <div class="skill-item"><i class="fab fa-docker"></i><span>Docker</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 70%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fab fa-git-alt"></i><span>Git & GitHub</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-terminal"></i><span>Linux & Shell</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 75%"></div></div>
-                        </div>
+                <div class="skill-category full-span">
+                    <div class="skill-cat-header">
+                        <i class="fas fa-layer-group"></i>
+                        <h3>Frameworks, Cloud & Tools</h3>
                     </div>
-                </div>
-
-                <!-- UI/UX -->
-                <div class="skill-category">
-                    <h3>UI/UX Design</h3>
-                    <div class="skill-items">
-                        <div class="skill-item"><i class="fab fa-figma"></i><span>Figma</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 80%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-mobile-alt"></i><span>Responsive Design</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 85%"></div></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Blockchain -->
-                <div class="skill-category">
-                    <h3>Blockchain (Beginner)</h3>
-                    <div class="skill-items">
-                        <div class="skill-item"><i class="fas fa-link"></i><span>Solidity</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 60%"></div></div>
-                        </div>
-                        <div class="skill-item"><i class="fas fa-network-wired"></i><span>Hyperledger Fabric</span>
-                            <div class="skill-bar"><div class="skill-fill" style="width: 55%"></div></div>
-                        </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Postman</span>
                     </div>
                 </div>
 
@@ -297,73 +260,76 @@
     </div>
 </section>
 
-<!-- ========================================================= -->
-<!-- ==================== INTERNSHIPS SECTION ================= -->
-<!-- ========================================================= -->
-
+<!-- ========================= INTERNSHIPS & EXPERIENCE ========================= -->
 <section id="internships" class="section internships">
     <div class="container">
-        <h2 class="section-title">Internships</h2>
+        <h2 class="section-title">Internships & Experience</h2>
         
         <div class="internships-content">
             <div class="internship-timeline">
                 
-                <!-- DevOps & Automation Intern -->
+                <!-- Deloitte -->
                 <div class="internship-item">
-                    <div class="internship-period">Feb 2025 – Aug 2025</div>
-                    <div class="internship-details">
-                        <h3>DevOps & Automation Intern – RaPa Learning (Remote)</h3>
-                        <ul class="internship-tasks">
-                            <li>Automated CI/CD pipelines for GitHub repositories and analytics dashboards</li>
-                            <li>Built reproducible workflows and modular UI components for review visualization</li>
-                            <li>Integrated GPT-based automation for generating intelligent feedback reports</li>
-                        </ul>
-                        <div class="internship-tech">
-                            <span>CI/CD</span>
-                            <span>GitHub Actions</span>
-                            <span>Automation</span>
-                            <span>GPT Integration</span>
+                    <div class="internship-header">
+                        <div>
+                            <h3>SAP Identity and Access Management (IAM) Intern</h3>
+                            <p class="company-name">Deloitte</p>
                         </div>
+                        <span class="internship-period">Apr 2026 – Jul 2026</span>
+                    </div>
+                    <ul class="internship-tasks">
+                        <li>Analyzed user issues through support tickets, identified patterns in access-related problems, and coordinated resolutions with technical teams.</li>
+                        <li>Worked with structured user and access data while following defined security and resolution processes.</li>
+                    </ul>
+                    <div class="internship-tech">
+                        <span>SAP IAM</span>
+                        <span>Access Governance</span>
+                        <span>Root-Cause Analysis</span>
+                        <span>Structured User Data</span>
+                    </div>
+                </div>
+
+                <!-- Everlytics -->
+                <div class="internship-item">
+                    <div class="internship-header">
+                        <div>
+                            <h3>Data Engineering Intern (Remote)</h3>
+                            <p class="company-name">Everlytics</p>
+                        </div>
+                        <span class="internship-period">Sep 2025 – Nov 2025</span>
+                    </div>
+                    <ul class="internship-tasks">
+                        <li>Developed Apache Airflow workflows for database-driven financial and analytics data pipelines.</li>
+                        <li>Performed data validation and implemented logging, exception handling, and retry logic to improve data quality and pipeline reliability.</li>
+                        <li>Integrated database and object storage systems for structured data ingestion and processing.</li>
+                    </ul>
+                    <div class="internship-tech">
+                        <span>Apache Airflow</span>
+                        <span>Python</span>
+                        <span>ETL Pipelines</span>
+                        <span>Data Validation</span>
+                        <span>Object Storage</span>
                     </div>
                 </div>
 
                 <!-- Research Intern -->
                 <div class="internship-item">
-                    <div class="internship-period">Apr 2025 – Jul 2025</div>
-                    <div class="internship-details">
-                        <h3>Research Intern – OCR/AI, CIIRC JIT (On-site)</h3>
-                        <ul class="internship-tasks">
-                            <li>Developed OCR pipeline using OpenCV & Tesseract for scanned document parsing</li>
-                            <li>Preprocessed 20K+ images and trained TensorFlow models with MLflow tracking</li>
-                        </ul>
-                        <div class="internship-tech">
-                            <span>OpenCV</span>
-                            <span>Tesseract</span>
-                            <span>TensorFlow</span>
-                            <span>MLflow</span>
+                    <div class="internship-header">
+                        <div>
+                            <h3>Research Intern – OCR / AI</h3>
+                            <p class="company-name">CIIRC, Jyothy Institute of Technology</p>
                         </div>
+                        <span class="internship-period">2025</span>
                     </div>
-                </div>
-
-                <!-- Everlytics Intern -->
-                <div class="internship-item">
-                    <div class="internship-period">Sep 2025 – Nov 2025</div>
-                    <div class="internship-details">
-                        <h3>Data Engineering & ML Intern – Everlytics (Remote)</h3>
-                        <ul class="internship-tasks">
-                            <li>Working on Apache Airflow, Git, and Python assessment for data engineering workflows</li>
-                            <li>Building data pipelines involving Doris database and S3/MinIO integration</li>
-                            <li>Creating Airflow DAGs to test DorisHook connector functions</li>
-                            <li>Converting Node.js CDC functions to Python and integrating with existing workflows</li>
-                        </ul>
-                        <div class="internship-tech">
-                            <span>Apache Airflow</span>
-                            <span>Python</span>
-                            <span>Docker</span>
-                            <span>Doris DB</span>
-                            <span>S3/MinIO</span>
-                            <span>Git</span>
-                        </div>
+                    <ul class="internship-tasks">
+                        <li>Processed scanned and handwritten documents using an OCR pipeline built with OpenCV and Tesseract.</li>
+                        <li>Created structured datasets and evaluated experiments using MLflow to improve model performance.</li>
+                    </ul>
+                    <div class="internship-tech">
+                        <span>OpenCV</span>
+                        <span>Tesseract OCR</span>
+                        <span>MLflow</span>
+                        <span>Dataset Engineering</span>
                     </div>
                 </div>
 
@@ -372,11 +338,7 @@
     </div>
 </section>
 
-
-
-
 <!-- ========================= PROJECTS ========================= -->
-
 <section id="project" class="section projects">
     <div class="container">
         <h2 class="section-title">Featured Projects</h2>
@@ -384,67 +346,57 @@
         <div class="projects-content">
             <div class="projects-grid">
 
+                <!-- Nipun AI -->
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="images/pf.png" alt="Mind Mates">
+                        <img src="images/pf.png" alt="Nipun AI Placement Management Platform">
+                        <div class="project-badge">Apr 2025 – Jul 2025</div>
                     </div>
                     <div class="project-info">
-                        <h3>MIND MATES – Placement Platform</h3>
-                        <p>Full-stack placement portal with dashboards, caching, REST APIs and cloud deployment.</p>
+                        <h3>Nipun AI – Placement Management Platform</h3>
+                        <ul class="project-bullets">
+                            <li>Designed data models to track candidate progress, evaluation metrics, interview workflows, and recruiter feedback.</li>
+                            <li>Developed APIs supporting resume evaluation, coding assessments, and interview workflows using structured application data.</li>
+                        </ul>
                         <div class="project-tech">
-                            <span>React</span><span>Node</span><span>MongoDB</span><span>FastAPI</span>
+                            <span>Spring Boot</span><span>MongoDB</span><span>REST APIs</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- Dehalish Stores -->
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="images/Cleveroad.jpg" alt="Stock Advisor">
+                        <img src="images/WordPress dashboard design concept.jpg" alt="Dehalish Stores E-Commerce Platform">
+                        <div class="project-badge">Full-Stack E-Commerce</div>
                     </div>
                     <div class="project-info">
-                        <h3>AI Stock Advisor</h3>
-                        <p>ML-powered financial advisor with React UI and real-time predictions.</p>
+                        <h3>Dehalish Stores – Full-Stack E-Commerce Platform</h3>
+                        <ul class="project-bullets">
+                            <li>Built user-facing workflows covering authentication, product discovery, cart, checkout, orders, and payments.</li>
+                            <li>Structured customer and transaction data in MySQL to support reliable order and inventory workflows.</li>
+                            <li>Integrated Razorpay and implemented validation to prevent duplicate transactions and inconsistent order states.</li>
+                        </ul>
                         <div class="project-tech">
-                            <span>Python</span><span>FastAPI</span><span>React</span>
+                            <span>React</span><span>TypeScript</span><span>PHP</span><span>MySQL</span><span>Razorpay</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- AI Stock Advisor -->
                 <div class="project-card">
                     <div class="project-image">
-                        <img src="images/Task manager app.jpg" alt="Criminal DB">
+                        <img src="images/Cleveroad.jpg" alt="AI Stock Advisor Predictive Analytics Application">
+                        <div class="project-badge">Predictive Analytics</div>
                     </div>
                     <div class="project-info">
-                        <h3>Police & Criminal Database</h3>
-                        <p>Role-based portal for police with secure CRUD operations.</p>
+                        <h3>AI Stock Advisor – Predictive Analytics Application</h3>
+                        <ul class="project-bullets">
+                            <li>Analyzed historical financial data and indicators to generate structured investment signals using a Random Forest model.</li>
+                            <li>Integrated external financial data through APIs and applied data validation before model processing.</li>
+                        </ul>
                         <div class="project-tech">
-                            <span>PHP</span><span>MySQL</span><span>HTML</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/WordPress dashboard design concept.jpg" alt="Dehalish Stores">
-                    </div>
-                    <div class="project-info">
-                        <h3>Dehalish Stores – Live E-Commerce</h3>
-                        <p>Vedic/traditional e-commerce platform built for a client.</p>
-                        <div class="project-tech">
-                            <span>React</span><span>Backend</span><span>Razorpay</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/Weather Forecast Dashboard.jpg" alt="OCR">
-                    </div>
-                    <div class="project-info">
-                        <h3>OCR Document Engine</h3>
-                        <p>Image preprocessing and text extraction pipeline built using OpenCV + Tesseract.</p>
-                        <div class="project-tech">
-                            <span>OpenCV</span><span>Tesseract</span><span>TensorFlow</span>
+                            <span>Python</span><span>Flask</span><span>Scikit-learn</span><span>Random Forest</span>
                         </div>
                     </div>
                 </div>
@@ -454,9 +406,47 @@
     </div>
 </section>
 
+<!-- ========================= CERTIFICATIONS ========================= -->
+<section id="certifications" class="section certifications">
+    <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-grid">
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                <div class="cert-details">
+                    <h3>PCP in Artificial Intelligence and Machine Learning</h3>
+                    <p class="cert-issuer">IIT Patna</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fab fa-java"></i></div>
+                <div class="cert-details">
+                    <h3>Complete Java Developer Course</h3>
+                    <p class="cert-issuer">Udemy • Jun 2025</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fab fa-aws"></i></div>
+                <div class="cert-details">
+                    <h3>AWS Academy Cloud Developing</h3>
+                    <p class="cert-issuer">AWS • May 2025</p>
+                </div>
+            </div>
+
+            <div class="cert-card">
+                <div class="cert-icon"><i class="fas fa-database"></i></div>
+                <div class="cert-details">
+                    <h3>Introduction to SQL</h3>
+                    <p class="cert-issuer">Simplilearn • Jun 2024</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 
 <!-- ========================= CONTACT ========================= -->
-
 <section id="contact" class="section contact">
     <div class="container">
         <h2 class="section-title">Get In Touch</h2>
@@ -466,7 +456,7 @@
                     <div class="contact-icon"><i class="fas fa-envelope"></i></div>
                     <div class="contact-details">
                         <h3>Email</h3>
-                        <p>shree.padmavathi@example.com</p>
+                        <p>sshreepadmavathi@gmail.com</p>
                         <a href="mailto:sshreepadmavathi@gmail.com">Send Email</a>
                     </div>
                 </div>
@@ -485,38 +475,40 @@
                     <div class="contact-details">
                         <h3>Location</h3>
                         <p>Bangalore, India</p>
-                        <a href="#" target="_blank">View on Map</a>
+                        <a href="https://maps.google.com/?q=Bangalore,India" target="_blank" rel="noopener noreferrer">View on Map</a>
                     </div>
                 </div>
 
                 <div class="contact-item">
-                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
                     <div class="contact-details">
-                        <a href="#" target="_blank">Send Message</a>
+                        <h3>LinkedIn & GitHub</h3>
+                        <p>Connect with me online</p>
+                        <a href="https://linkedin.com/in/shree-padmavathi-s-229486262" target="_blank" rel="noopener noreferrer">LinkedIn</a> • 
+                        <a href="https://github.com/sshreepadmavathi" target="_blank" rel="noopener noreferrer">GitHub</a>
                     </div>
                 </div>
-
             </div>
 
             <div class="contact-form">
                 <form id="contactForm">
                     <div class="form-group">
-                        <input type="text" id="name" name="name" required>
+                        <input type="text" id="name" name="name" placeholder=" " required>
                         <label for="name">Your Name</label>
                     </div>
 
                     <div class="form-group">
-                        <input type="email" id="email" name="email" required>
+                        <input type="email" id="email" name="email" placeholder=" " required>
                         <label for="email">Your Email</label>
                     </div>
 
                     <div class="form-group">
-                        <input type="text" id="subject" name="subject" required>
-                        <label for="subject">Your Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder=" " required>
+                        <label for="subject">Subject</label>
                     </div>
 
                     <div class="form-group">
-                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
                         <label for="message">Your Message</label>
                     </div>
 
@@ -526,12 +518,17 @@
                     </button>
                 </form>
             </div>
-
         </div>
     </div>
 </section>
 
 </main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 Shree Padmavathi. Built with passion for Data, Analytics & Software Engineering.</p>
+    </div>
+</footer>
 
 <script src="script.js"></script>
 </body>
