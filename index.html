@@ -88,10 +88,13 @@
                 </div>
             </div>
 
+            <!-- Hero Picture (1:1 aspect ratio matching images/profile.png) -->
             <div class="home-image">
                 <div class="image-container">
                     <div class="image-glow"></div>
-                    <img src="images/profile.png" alt="Shree Padmavathi" class="profile-image">
+                    <div class="hero-photo-frame">
+                        <img src="images/profile.png" alt="Shree Padmavathi" class="profile-image">
+                    </div>
 
                     <div class="floating-card card-1">
                         <i class="fas fa-database"></i><span>SQL & Python</span>
@@ -112,12 +115,23 @@
 <section id="about" class="section about">
     <div class="container">
         <div class="about-content">
+            <!-- About Picture Stack: 1:1 Headshot + 4:5 Personal Photos with locked aspect ratios -->
             <div class="about-image">
-                <div class="image-wrapper">
-                    <img src="images/profile.png" alt="Shree Padmavathi" class="about-img">
-                    <div class="experience-badge">
-                        <span class="badge-number">2026</span>
-                        <span class="badge-text">CSE Grad</span>
+                <div class="about-photo-grid">
+                    <div class="photo-card main-photo">
+                        <img src="images/profile.png" alt="Shree Padmavathi Professional Portrait" class="about-img">
+                        <div class="experience-badge">
+                            <span class="badge-number">2026</span>
+                            <span class="badge-text">CSE Grad</span>
+                        </div>
+                    </div>
+                    <div class="photo-sub-row">
+                        <div class="photo-card sub-photo">
+                            <img src="images/anime.jpg" alt="Shree Padmavathi Candid" class="about-sub-img">
+                        </div>
+                        <div class="photo-card sub-photo">
+                            <img src="images/real.jpg" alt="Shree Padmavathi Portrait" class="about-sub-img">
+                        </div>
                     </div>
                 </div>
             </div>
